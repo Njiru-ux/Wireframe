@@ -83,6 +83,9 @@ Flowcharts + wireframes.
 
 **Why use it:** Best for mixing wireframes with process flows or system diagrams.
 
+**Recommend Tool: Figma**
+Figma is the best tool for the job because it’s easy to use, cloud-based, and supports real-time collaboration. It allows teams to move seamlessly from simple sketches to interactive prototypes using reusable components and built-in prototyping tools, making the design process faster and more efficient.
+
 # Benefits of Wireframing 
 
 Wireframing is an essential step in software development because it acts as a blueprint that guides design, clarifies functionality, and aligns teams before coding begins. It improves communication among designers, developers, and stakeholders, while surfacing usability issues early to save time and resources. By evolving from low- to high-fidelity, wireframes also support iterative development, ensuring the final product meets both user needs and project goals.
